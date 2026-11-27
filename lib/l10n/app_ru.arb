@@ -905,5 +905,10 @@
   "fluxcoreServersSelected": "Выбрано",
   "fluxcoreChooseTarget": "Применить выбор к:",
   "fluxcoreTargetEntry": "Вход",
-  "fluxcoreTargetExit": "Выход"
+  "fluxcoreTargetExit": "Выход",
+  "systemProxyTitle": "Системный прокси",
+  "autoSystemProxy": "Автоматический системный прокси",
+  "autoSystemProxySubtitle": "Автоматически направлять трафик системы через активный туннель и отключать при разрыве",
+  "systemProxyActiveBadge": "ВКЛ",
+  "systemProxyInactive": "Неактивно (ожидание подключения туннеля)"
 }

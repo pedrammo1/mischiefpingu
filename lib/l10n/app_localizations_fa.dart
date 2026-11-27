@@ -2032,4 +2032,20 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get fluxcoreTargetExit => 'خروجی';
+
+  @override
+  String get systemProxyTitle => 'پروکسی سیستم';
+
+  @override
+  String get autoSystemProxy => 'تنظیم خودکار پروکسی سیستم';
+
+  @override
+  String get autoSystemProxySubtitle =>
+      'هدایت خودکار ترافیک سیستم از طریق تونل فعال و غیرفعال‌سازی هنگام قطع اتصال';
+
+  @override
+  String get systemProxyActiveBadge => 'فعال';
+
+  @override
+  String get systemProxyInactive => 'غیرفعال (در انتظار اتصال تونل)';
 }

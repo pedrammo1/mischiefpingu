@@ -57,6 +57,7 @@ import '../services/npv/npv_paths.dart';
 import '../services/fluxcore/fluxcore_paths.dart';
 import '../services/wireguard/wireguard_log_watcher.dart';
 import '../services/sstp/sstp_keepalive.dart';
+import '../services/system_proxy_service.dart';
 
 part 'app_provider_snapshot.dart';
 part 'sstp/sstp_launch.dart';
@@ -115,9 +116,12 @@ part 'app_provider_tunnel_helpers.dart';
 part 'app_provider_log_watchers_verify.dart';
 part 'app_provider_lifecycle_shutdown.dart';
 part 'app_provider_process_listener_sync.dart';
+part 'app_provider_system_proxy.dart';
 
 class AppProvider extends ChangeNotifier {
   final ProcessService processService = ProcessService();
+  late final SystemProxyService systemProxyService;
+  final List<String> _systemProxyStack = [];
 
   late AetherAutoTestService _aetherTestService;
   AetherAutoTestService get aetherTestService => _aetherTestService;

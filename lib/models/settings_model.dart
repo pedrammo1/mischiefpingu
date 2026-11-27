@@ -214,6 +214,7 @@ class AppSettings {
 
   String themeId;
   bool muted;
+  bool autoSystemProxy;
   List<String> enabledLogSources;
 
   AppSettings({
@@ -344,6 +345,7 @@ class AppSettings {
     this.psiphonBinarySha = '',
     this.themeId = 'ocean',
     this.muted = false,
+    this.autoSystemProxy = true,
     this.watchdogEnabled = true,
     this.watchdogNetworkProfile = 'harsh',
     this.wireguardConfigRaw = '',

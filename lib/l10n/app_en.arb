@@ -960,5 +960,10 @@
   "fluxcoreServersSelected": "Selected",
   "fluxcoreChooseTarget": "Apply selection to:",
   "fluxcoreTargetEntry": "Entry",
-  "fluxcoreTargetExit": "Exit"
+  "fluxcoreTargetExit": "Exit",
+  "systemProxyTitle": "System Proxy",
+  "autoSystemProxy": "Auto System Proxy",
+  "autoSystemProxySubtitle": "Automatically route OS traffic through the active tunnel and disable on disconnect",
+  "systemProxyActiveBadge": "ON",
+  "systemProxyInactive": "Inactive (waiting for tunnel connection)"
 }

@@ -33,7 +33,7 @@ class AppUpdateStateManager {
 
   AppUpdateStateManager({required this.onChanged});
 
-  static const String _owner = 'FossilizedProgrammer';
+  static const String _owner = 'pedrammo1';
   static const String _repo = 'mischiefpingu';
 
   AppUpdateService? _service;

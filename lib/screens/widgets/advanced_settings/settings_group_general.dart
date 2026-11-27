@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../../l10n/language_selector_tile.dart';
 import '../theme_selector_tile.dart';
 import '../../../widgets/notifications_settings_tile.dart';
+import '../../../widgets/system_proxy_settings_tile.dart';
 import '../../../widgets/internet_quality_tile.dart';
 import '../../../widgets/diagnostics/connection_health_section.dart';
 
@@ -22,6 +23,7 @@ class SettingsGroupGeneral extends StatelessWidget {
         ConnectionHealthSection(),
         ThemeSelectorTile(),
         LanguageSelectorTile(),
+        SystemProxySettingsTile(),
         NotificationsSettingsTile(),
       ],
     );

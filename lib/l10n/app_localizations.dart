@@ -3822,6 +3822,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Exit'**
   String get fluxcoreTargetExit;
+
+  /// No description provided for @systemProxyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'System Proxy'**
+  String get systemProxyTitle;
+
+  /// No description provided for @autoSystemProxy.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto System Proxy'**
+  String get autoSystemProxy;
+
+  /// No description provided for @autoSystemProxySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatically route OS traffic through the active tunnel and disable on disconnect'**
+  String get autoSystemProxySubtitle;
+
+  /// No description provided for @systemProxyActiveBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'ON'**
+  String get systemProxyActiveBadge;
+
+  /// No description provided for @systemProxyInactive.
+  ///
+  /// In en, this message translates to:
+  /// **'Inactive (waiting for tunnel connection)'**
+  String get systemProxyInactive;
 }
 
 class _AppLocalizationsDelegate

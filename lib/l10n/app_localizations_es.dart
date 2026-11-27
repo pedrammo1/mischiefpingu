@@ -2048,4 +2048,20 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get fluxcoreTargetExit => 'Salida';
+
+  @override
+  String get systemProxyTitle => 'Proxy del sistema';
+
+  @override
+  String get autoSystemProxy => 'Proxy del sistema automático';
+
+  @override
+  String get autoSystemProxySubtitle =>
+      'Enrutar automáticamente el tráfico del sistema por el túnel activo y desactivar al desconectar';
+
+  @override
+  String get systemProxyActiveBadge => 'ACTIVO';
+
+  @override
+  String get systemProxyInactive => 'Inactivo (esperando conexión del túnel)';
 }

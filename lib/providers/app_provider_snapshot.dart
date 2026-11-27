@@ -5,6 +5,7 @@ class _TunnelStateSnapshot {
   final bool psiphonRunning;
   final bool psiphonConnected;
   final bool aetherRunning;
+  final bool aetherTunnelReady;
   final bool torRunning;
   final bool torConnected;
   final int torBootstrapProgress;
@@ -31,6 +32,7 @@ class _TunnelStateSnapshot {
     required this.psiphonRunning,
     required this.psiphonConnected,
     required this.aetherRunning,
+    required this.aetherTunnelReady,
     required this.torRunning,
     required this.torConnected,
     required this.torBootstrapProgress,
@@ -58,6 +60,7 @@ class _TunnelStateSnapshot {
         other.psiphonRunning == psiphonRunning &&
         other.psiphonConnected == psiphonConnected &&
         other.aetherRunning == aetherRunning &&
+        other.aetherTunnelReady == aetherTunnelReady &&
         other.torRunning == torRunning &&
         other.torConnected == torConnected &&
         other.torBootstrapProgress == torBootstrapProgress &&
@@ -83,6 +86,7 @@ class _TunnelStateSnapshot {
         psiphonRunning,
         psiphonConnected,
         aetherRunning,
+        aetherTunnelReady,
         torRunning,
         torConnected,
         torBootstrapProgress,

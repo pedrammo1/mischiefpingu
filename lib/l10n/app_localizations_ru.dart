@@ -2042,4 +2042,20 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get fluxcoreTargetExit => 'Выход';
+
+  @override
+  String get systemProxyTitle => 'Системный прокси';
+
+  @override
+  String get autoSystemProxy => 'Автоматический системный прокси';
+
+  @override
+  String get autoSystemProxySubtitle =>
+      'Автоматически направлять трафик системы через активный туннель и отключать при разрыве';
+
+  @override
+  String get systemProxyActiveBadge => 'ВКЛ';
+
+  @override
+  String get systemProxyInactive => 'Неактивно (ожидание подключения туннеля)';
 }

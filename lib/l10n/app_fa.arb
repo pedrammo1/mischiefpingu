@@ -891,5 +891,10 @@
   "fluxcoreServersSelected": "انتخاب‌شده",
   "fluxcoreChooseTarget": "اعمال انتخاب روی:",
   "fluxcoreTargetEntry": "ورودی",
-  "fluxcoreTargetExit": "خروجی"
+  "fluxcoreTargetExit": "خروجی",
+  "systemProxyTitle": "پروکسی سیستم",
+  "autoSystemProxy": "تنظیم خودکار پروکسی سیستم",
+  "autoSystemProxySubtitle": "هدایت خودکار ترافیک سیستم از طریق تونل فعال و غیرفعال‌سازی هنگام قطع اتصال",
+  "systemProxyActiveBadge": "فعال",
+  "systemProxyInactive": "غیرفعال (در انتظار اتصال تونل)"
 }

@@ -28,6 +28,9 @@ mixin WindowCloseHandler<T extends StatefulWidget> on State<T> {
   Future<void> _fastClose(AppProvider provider) async {
     try {
       provider.cancelAllAutoReconnect();
+      if (provider.systemProxyService.isActive) {
+        await provider.systemProxyService.disable();
+      }
       await windowManager.setPreventClose(false);
       await Future.delayed(const Duration(milliseconds: 50));
       await windowManager.destroy();

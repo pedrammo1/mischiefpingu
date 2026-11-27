@@ -23,6 +23,7 @@ extension AppProviderProcessListener on AppProvider {
       psiphonRunning: processService.isPsiphonRunning,
       psiphonConnected: processService.isPsiphonConnected,
       aetherRunning: processService.isAetherRunning,
+      aetherTunnelReady: processService.isAetherTunnelReady,
       torRunning: processService.isTorRunning,
       torConnected: processService.isTorConnected,
       torBootstrapProgress: processService.torBootstrapProgress,
@@ -50,6 +51,7 @@ extension AppProviderProcessListener on AppProvider {
       updateTunnelStatuses();
       syncWatchdogs();
       _syncHealthMonitors(currentState, previousState);
+      syncSystemProxy(currentState);
     }
     touch();
   }

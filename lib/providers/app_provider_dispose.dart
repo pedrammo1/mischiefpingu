@@ -43,4 +43,7 @@ void disposeAppProvider(AppProvider p) {
 
   // ─── Listener از processService ───
   p.processService.removeListener(p.handleProcessServiceChange);
+
+  // ─── System Proxy cleanup ───
+  p.systemProxyService.disableSync();
 }

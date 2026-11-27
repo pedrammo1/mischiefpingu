@@ -960,5 +960,10 @@
   "fluxcoreServersSelected": "Seleccionado",
   "fluxcoreChooseTarget": "Aplicar la selección a:",
   "fluxcoreTargetEntry": "Entrada",
-  "fluxcoreTargetExit": "Salida"
+  "fluxcoreTargetExit": "Salida",
+  "systemProxyTitle": "Proxy del sistema",
+  "autoSystemProxy": "Proxy del sistema automático",
+  "autoSystemProxySubtitle": "Enrutar automáticamente el tráfico del sistema por el túnel activo y desactivar al desconectar",
+  "systemProxyActiveBadge": "ACTIVO",
+  "systemProxyInactive": "Inactivo (esperando conexión del túnel)"
 }

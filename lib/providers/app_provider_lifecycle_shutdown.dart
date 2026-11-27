@@ -46,6 +46,10 @@ extension AppProviderLifecycleShutdown on AppProvider {
     );
     reconnectManager.cancelAll();
 
+    try {
+      await systemProxyService.disable();
+    } catch (_) {}
+
     // ⚠️ قبل از هر توقفی، همه را «دستی متوقف‌شده» علامت می‌زنیم. هر start
     // در جریان بعد از هر await با همین پرچم کنسل می‌شود (و اگر پروسه را
     // تازه ساخته باشد، خودش می‌بندد) و upstream resolverها هم دیگر تونل

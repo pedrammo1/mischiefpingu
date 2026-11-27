@@ -15,6 +15,7 @@ part of 'app_provider.dart';
 ///  یک بار set می‌شه، رفتار نهایی تغییری نمی‌کنه.
 /// ═══════════════════════════════════════════════════════════════
 void initializeAppProvider(AppProvider p) {
+  p.systemProxyService = SystemProxyService(log: p.processService.addLog);
   p.processService.ensureInitialized();
   p.processService.addListener(p.handleProcessServiceChange);
 
